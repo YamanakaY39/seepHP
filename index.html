@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="一般社団法人SEEP (System Engineer＆Employer Partnership)は、2014年に発足された協同組合です。"
+    />
+
+    <!-- googleフォント -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- bootstrap、CSS読み込み -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- ファビコン -->
+    <link rel="icon" href="img/seepicon.ico" />
+
+    <!-- gsap読み込み -->
+    <script src="js/gsap.min.js"></script>
+    <script src="js/ScrollTrigger.min.js"></script>
+
+    <title>一般社団法人SEEP(System Engineer＆Employer Partnership)</title>
+  </head>
+  <body>
+    <!-- ナビゲーションコンテンツ -->
+    <nav class="navbar navbar-expand-md bg-body-tertiary fixed-top">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+          <img src="./img/seepiconimg.jpg" alt="スモール円ロゴ" />
+          SEEP
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasNavbar"
+          aria-controls="offcanvasNavbar"
+          style="box-shadow: none"
+          ;
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="offcanvas offcanvas-end w-auto"
+          tabindex="-1"
+          id="offcanvasNavbar"
+          aria-labelledby="offcanvasNavbarLabel"
+        >
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasNavbarLabel">メニュー</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="offcanvas"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="offcanvas-body">
+            <ul class="navbar-nav justify-content-center flex-grow-1 pe-3">
+              <li class="nav-item">
+                <a class="nav-link mx-3" href="#concept">
+                  SEEPとは / <span class="para-opacity"> concept</span>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link mx-3" href="#organization"
+                  >組織概要 /
+                  <span class="para-opacity"> organization</span>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link mx-3" href="#activities"
+                  >活動内容 / <span class="para-opacity"> activities</span></a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- トップコンテンツ -->
+    <a id="top"></a>
+    <div class="container1 mt-5 pt-4 container-fluid d-flex">
+      <div class="wrap_left position-relative w-50">
+        <img
+          src="img/logo.png"
+          class="position-absolute top-50 start-50 img-fluid"
+          alt="トップロゴ"
+        />
+        <p class="position-absolute bottom-0">
+          Copyright(c) 2024 一般社団法人SEEP System Engineer＆Employer
+          Partnership Inc. All Rights Reserved.
+        </p>
+      </div>
+      <!-- トップ右画像ここから -->
+      <!-- <img src="img/seep_top_right.webp" class="wrap_right w-50" /> おためし-->
+      <div class="wrap_right">
+        <picture>
+          <source
+            srcset="img/seep_top_right.webp"
+            type="image/webp"
+            height="100%"
+          />
+          <img src="img/seep_top_right.jpg" alt="サイドイメージ" />
+        </picture>
+      </div>
+      <!-- トップ右画像ここまで -->
+    </div>
+
+    <!-- コンセプト -->
+    <a id="concept"></a>
+    <div class="hscrl_area overflow-hidden js-area">
+      <div class="hscrl_wrap d-md-flex js-wrap">
+        <!-- スライド1 -->
+        <div
+          class="hscrl_item min-vw-100 min-vh-100 item01 js-item container-fluid position-relative p-5"
+        >
+          <figure class="pt-3 ps-3">
+            <blockquote class="blockquote">
+              <h4 class="text-success-emphasis">SEEPとは</h4>
+            </blockquote>
+            <figcaption class="blockquote-footer">concept</figcaption>
+          </figure>
+
+          <h2 class="index1 text-center position-absolute">1.歴史</h2>
+          <p class="fuwari1 conceptpara1 position-absolute z-1">
+            一般社団法人SEEP (System Engineer＆Employer
+            Partnership)は、2014年に発足された協同組合です。
+          </p>
+          <div class="conceptimg1 js-img1 position-absolute">
+            <picture>
+              <source type="image/webp" srcset="img/con4.webp" height="100%" />
+              <img src="img/con4.jpg" alt="コンセプト画像4" />
+            </picture>
+          </div>
+          <div class="conceptimg2 js-img2 position-absolute d-none d-md-block">
+            <picture>
+              <source type="image/webp" srcset="img/con2.webp" height="100%" />
+              <img src="img/con2.jpg" alt="コンセプト画像2" />
+            </picture>
+          </div>
+        </div>
+        <!-- スライド2 -->
+        <div
+          class="hscrl_item min-vw-100 min-vh-100 item02 js-item container-fluid position-relative p-5"
+        >
+          <h2 class="index1 text-center position-absolute">2.活動</h2>
+          <p class="fuwari2 conceptpara1 position-absolute z-1">
+            ITエンジニアの交流会や各種イベントの実施、企業間の垣根を越えた『人と企業』『企業と企業』『人と人』とを結び付ける様々な活動をしております。例えば、年数回、SEEP全体でのレクリエーションを開催しています。
+          </p>
+          <div class="conceptimg3 js-img3 position-absolute">
+            <picture>
+              <source type="image/webp" srcset="img/con1.webp" width="100%" />
+              <img src="./img/con1.jpg" alt="コンセプト画像1" />
+            </picture>
+          </div>
+        </div>
+        <!-- スライド3 -->
+        <div
+          class="hscrl_item min-vw-100 min-vh-100 item03 js-item container-fluid position-relative p-5"
+        >
+          <h2 class="index1 text-center position-absolute">3.運営</h2>
+          <p class="fuwari3 conceptpara1 position-absolute z-1">
+            レクリエーションを通して、会社の枠を超えた社員間の交流を行うことにより、自発的な社員間のコミュニティ作りとリフレッシュを目的としております。社員間のコミュニティを通して組合組織力の向上と組合員の成長を目指しています。
+          </p>
+          <div class="conceptimg4 js-img4 position-absolute">
+            <picture>
+              <source type="image/webp" srcset="img/con5.webp" height="100%" />
+              <img src="./img/con5.jpg" alt="コンセプト画像5" />
+            </picture>
+          </div>
+          <div class="conceptimg5 js-img5 position-absolute d-none d-md-block">
+            <picture>
+              <source type="image/webp" srcset="img/con3.webp" height="100%" />
+              <img src="./img/con3.jpg" alt="コンセプト画像3" />
+            </picture>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 組織概要 -->
+    <a id="organization"></a>
+    <div class="org container-md mt-3">
+      <figure class="pt-3 ps-3">
+        <blockquote class="blockquote">
+          <h4 class="text-success-emphasis">組織概要</h4>
+        </blockquote>
+        <figcaption class="blockquote-footer">organization</figcaption>
+      </figure>
+
+      <div class="container">
+        <div class="row">
+          <h4 class="col-md-2 text-center bg-success-subtle p-3">拠点</h4>
+          <table class="col-md table table-hover">
+            <tr>
+              <th>名称</th>
+              <td>一般社団法人SEEP(System Engineer&Employer Partnership)</td>
+            </tr>
+            <tr>
+              <th>設立</th>
+              <td>平成26年4月22日</td>
+            </tr>
+            <tr>
+              <th>所在地</th>
+              <td>東京都豊島区南池袋1-18-1 池袋三品ビル3F</td>
+            </tr>
+            <tr>
+              <th>活動内容</th>
+              <td>ITエンジニアの交流会や各種イベントの実施など</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+
+      <!-- 組合員情報 -->
+      <div class="container">
+        <div class="row">
+          <h4 class="col-md-2 text-center bg-success-subtle p-3">会員</h4>
+          <table class="col-md table table-hover">
+            <thead>
+              <tr>
+                <th class="post">役職名</th>
+                <th class="fullName">氏名</th>
+                <th class="companyName">会社名</th>
+              </tr>
+            </thead>
+            <tr>
+              <td>理事長</td>
+              <td>金子　博幸</td>
+              <td>
+                <a
+                  class="link-dark link-offset-2 link-underline-opacity-0 link-underline-opacity-100-hover"
+                  href="http://www.nisc.co.jp/"
+                  >株式会社ＮＩＳ</a
+                >
+              </td>
+            </tr>
+            <tr>
+              <td>副理事長</td>
+              <td>隅山　太朗</td>
+              <td>
+                <a
+                  class="link-dark link-offset-2 link-underline-opacity-0 link-underline-opacity-100-hover"
+                  href="https://www.sishin.com/"
+                  >株式会社シシン</a
+                >
+              </td>
+            </tr>
+            <tr>
+              <td>副理事長</td>
+              <td>妹尾　準</td>
+              <td>
+                <a
+                  class="link-dark link-offset-2 link-underline-opacity-0 link-underline-opacity-100-hover"
+                  href="http://www.solidseed.co.jp/"
+                  >ソリッドシード株式会社</a
+                >
+              </td>
+            </tr>
+            <tr>
+              <td>理事(研修委員長)</td>
+              <td>湯田　大介</td>
+              <td>
+                <a
+                  class="link-dark link-offset-2 link-underline-opacity-0 link-underline-opacity-100-hover"
+                  href="http://three-waves.com/"
+                  >株式会社スリィ・ウェイブ</a
+                >
+              </td>
+            </tr>
+            <tr>
+              <td>理事(会計)</td>
+              <td>永井　伸一</td>
+              <td>
+                <a
+                  class="link-dark link-offset-2 link-underline-opacity-0 link-underline-opacity-100-hover"
+                  href="http://www.sys-adv.com/index.html"
+                  >株式会社システムアドバンス</a
+                >
+              </td>
+            </tr>
+            <tr>
+              <td>理事(監査)</td>
+              <td>山中　太郎</td>
+              <td>
+                <a
+                  class="link-dark link-offset-2 link-underline-opacity-0 link-underline-opacity-100-hover"
+                  href="http://aegis.cx/index.html"
+                  >株式会社イージス</a
+                >
+              </td>
+            </tr>
+            <tr>
+              <td>理事</td>
+              <td>藤田　崇之</td>
+              <td>
+                <a
+                  class="link-dark link-offset-2 link-underline-opacity-0 link-underline-opacity-100-hover"
+                  href="http://ahola.co.jp/"
+                  >株式会社アオラ</a
+                >
+              </td>
+            </tr>
+            <tr>
+              <td>理事</td>
+              <td>鈴木　信吾</td>
+              <td>
+                <a
+                  class="link-dark link-offset-2 link-underline-opacity-0 link-underline-opacity-100-hover"
+                  href="https://afx-pro.com/"
+                  >株式会社アフェックス</a
+                >
+              </td>
+            </tr>
+            <tr>
+              <td>理事</td>
+              <td>石野　康子</td>
+              <td>
+                <a
+                  class="link-dark link-offset-2 link-underline-opacity-0 link-underline-opacity-100-hover"
+                  href="https://www.technes.co.jp/"
+                  >株式会社テクネス</a
+                >
+              </td>
+            </tr>
+            <tr>
+              <td></td>
+              <td>小松　晋一郎</td>
+              <td>
+                <a
+                  class="link-dark link-offset-2 link-underline-opacity-0 link-underline-opacity-100-hover"
+                  href="http://www.chatlune.jp/"
+                  >株式会社シャルーン</a
+                >
+              </td>
+            </tr>
+            <tr>
+              <td></td>
+              <td>久保　優介</td>
+              <td>
+                <a
+                  class="link-dark link-offset-2 link-underline-opacity-0 link-underline-opacity-100-hover"
+                  href="https://www.frontec.co.jp/"
+                  >株式会社フロンテック</a
+                >
+              </td>
+            </tr>
+            <tr>
+              <td></td>
+              <td>安藤　壮人</td>
+              <td>
+                <a
+                  class="link-dark link-offset-2 link-underline-opacity-0 link-underline-opacity-100-hover"
+                  href="https://sodaisystem.co.jp/"
+                  >株式会社ソーダイシステム</a
+                >
+              </td>
+            </tr>
+            <tr>
+              <td></td>
+              <td>上野　健吾</td>
+              <td>
+                <a
+                  class="link-dark link-offset-2 link-underline-opacity-0 link-underline-opacity-100-hover"
+                  href="http://www.finegate.co.jp/"
+                  >株式会社ファインゲート</a
+                >
+              </td>
+            </tr>
+            <tr>
+              <td></td>
+              <td>田口　基喜</td>
+              <td>
+                <a
+                  class="link-dark link-offset-2 link-underline-opacity-0 link-underline-opacity-100-hover"
+                  href="http://www.ricka.co.jp/"
+                  >株式会社リッカ</a
+                >
+              </td>
+            </tr>
+            <tr>
+              <td></td>
+              <td>田中　未由生</td>
+              <td>
+                <a
+                  class="link-dark link-offset-2 link-underline-opacity-0 link-underline-opacity-100-hover"
+                  href="http://dreamhanks.com/"
+                  >株式会社DreamHanks</a
+                >
+              </td>
+            </tr>
+            <tr>
+              <td></td>
+              <td>川嶋　悠太</td>
+              <td>
+                <a
+                  class="link-dark link-offset-2 link-underline-opacity-0 link-underline-opacity-100-hover"
+                  href="https://www.reinonfunny.co.jp/"
+                  >株式会社レインオンファニー</a
+                >
+              </td>
+            </tr>
+            <tr>
+              <td></td>
+              <td>芳沢　良</td>
+              <td>
+                <a
+                  class="link-dark link-offset-2 link-underline-opacity-0 link-underline-opacity-100-hover"
+                  href="https://www.unlimit-ed.co.jp/"
+                  >アンリミ株式会社</a
+                >
+              </td>
+            </tr>
+          </table>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="row">
+          <h4 class="col-md-2 text-center bg-success-subtle p-3">顧問</h4>
+          <table class="col-md table table-hover">
+            <thead>
+              <tr>
+                <th class="post">役割</th>
+                <th class="fullName">氏名</th>
+                <th class="companyName">会社名</th>
+              </tr>
+            </thead>
+            <tr>
+              <td>弁護士</td>
+              <td>荒井 裕己</td>
+              <td>荒井法律事務所</td>
+            </tr>
+            <tr>
+              <td>税理士</td>
+              <td>海東 和朗</td>
+              <td>海東時男税理士事務所</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- 活動内容 -->
+
+    <a id="activities"></a>
+    <div class="bg-success-subtle container-sm mt-5 mb-3 pb-3">
+      <figure class="pt-3 ps-3">
+        <blockquote class="blockquote">
+          <h4 class="text-success-emphasis">活動実績</h4>
+        </blockquote>
+        <figcaption class="blockquote-footer">activities</figcaption>
+      </figure>
+
+      <!-- FY2024内容 -->
+      <div
+        class="fywraps w-75 mx-auto my-2 rounded position-relative overflow-x-hidden"
+      >
+        <div class="fywrapin1 m-3">
+          <h2 class="FY20xx">FY2024</h2>
+          <ul class="FYlist pb-3">
+            <li>2024年04月　ハラスメント研修</li>
+            <li>2024年04月　キックオフパーティ</li>
+            <li>2024年07月　地引網BBQ</li>
+            <li>2024年09月　営業会</li>
+            <li>2024年10月　社長会</li>
+            <li>2025年02月　ダーツ大会</li>
+          </ul>
+        </div>
+        <div class="fywrapin2 position-absolute">
+          <img
+            class="fyimg object-fit-cover d-none d-lg-block"
+            src="./img/202502darts01.jpg"
+            loading="lazy"
+          />
+          <img
+            class="fylogo d-block d-lg-none"
+            src="./img/logo.png"
+            alt="seepロゴ"
+          />
+        </div>
+      </div>
+
+      <!-- FY2023内容 -->
+      <div
+        class="fywraps w-75 mx-auto my-2 rounded position-relative overflow-x-hidden"
+      >
+        <div class="fywrapin1 m-3">
+          <h2 class="FY20xx">FY2023</h2>
+          <ul class="FYlist pb-3">
+            <li>2023年04月　ハラスメント研修</li>
+            <li>2023年04月　キックオフパーティ</li>
+            <li>2023年04月　経営相談会</li>
+            <li>2023年07月　地引網BBQ</li>
+            <li>2023年07月　経営相談会</li>
+            <li>2023年08月　経営相談会</li>
+            <li>2023年09月　営業会</li>
+            <li>2023年10月　社長会</li>
+            <li>2024年02月　ダーツ大会</li>
+            <li>2024年03月　ソレイユの丘BBQ</li>
+          </ul>
+        </div>
+        <div class="fywrapin2 position-absolute">
+          <img
+            class="fyimg object-fit-cover d-none d-lg-block"
+            src="img/2023president.jpg"
+            loading="lazy"
+          />
+          <img
+            class="fylogo d-block d-lg-none"
+            src="./img/logo.png"
+            alt="seepロゴ"
+          />
+        </div>
+      </div>
+
+      <!-- FY2022内容 -->
+      <div
+        class="fywraps w-75 mx-auto my-2 rounded position-relative overflow-x-hidden"
+      >
+        <div class="fywrapin1 p-3">
+          <h2 class="FY20xx">FY2022</h2>
+          <ul class="FYlist">
+            <li>2022年04月　ハラスメント研修</li>
+            <li>2022年07月　地引網BBQ</li>
+            <li>2022年10月　キックオフパーティ</li>
+            <li>2022年11月　ビール工場見学</li>
+          </ul>
+        </div>
+        <div class="fywrapin2 position-absolute">
+          <img
+            class="fyimg object-fit-cover d-none d-lg-block"
+            src="img/2022beer.jpg"
+            loading="lazy"
+          />
+          <img
+            class="fylogo d-block d-lg-none"
+            src="./img/logo.png"
+            alt="seepロゴ"
+          />
+        </div>
+      </div>
+
+      <!-- FY2021内容 -->
+      <div
+        class="fywraps w-75 mx-auto my-2 rounded position-relative overflow-x-hidden"
+      >
+        <div class="fywrapin1 p-3">
+          <h2 class="FY20xx">FY2021</h2>
+          <ul class="FYlist">
+            <li>2021年06月　セキュリティ研修</li>
+            <li>2021年11月　eスポーツ大会</li>
+            <li>2021年12月　ハラスメント研修</li>
+          </ul>
+        </div>
+        <div class="fywrapin2 position-absolute">
+          <img
+            class="fyimg object-fit-cover d-none d-lg-block"
+            src="img/2021esports.png"
+            loading="lazy"
+          />
+          <img
+            class="fylogo d-block d-lg-none"
+            src="./img/logo.png"
+            alt="seepロゴ"
+          />
+        </div>
+      </div>
+
+      <!-- FY2020内容 -->
+      <div
+        class="fywraps w-75 mx-auto my-2 rounded position-relative overflow-x-hidden"
+      >
+        <div class="fywrapin1 p-3">
+          <h2 class="FY20xx">FY2020</h2>
+          <ul class="FYlist">
+            <li>2020年10月　セキュリティ研修</li>
+            <li>2021年03月　eスポーツ大会</li>
+          </ul>
+        </div>
+        <div class="fywrapin2 position-absolute">
+          <img
+            class="fyimg object-fit-cover d-none d-lg-block"
+            src="img/S__59064415.jpg"
+            loading="lazy"
+          />
+          <img
+            class="fylogo d-block d-lg-none"
+            src="./img/logo.png"
+            alt="seepロゴ"
+          />
+        </div>
+      </div>
+
+      <!-- FY2019内容 -->
+      <div
+        class="fywraps w-75 mx-auto my-2 rounded position-relative overflow-x-hidden"
+      >
+        <div class="fywrapin1 p-3">
+          <h2 class="FY20xx">FY2019</h2>
+          <ul class="FYlist">
+            <li>2019年04月　キックオフパーティ</li>
+            <li>2019年07月　地引網BBQ</li>
+            <li>2019年09月　社長会</li>
+            <li>2019年10月　セキュリティ研修</li>
+            <li>2019年11月　屋形船</li>
+            <li>2020年01月　合同企業説明会</li>
+            <li>2020年02月　ダーツ大会</li>
+          </ul>
+        </div>
+        <div class="fywrapin2 position-absolute">
+          <img
+            class="fyimg object-fit-cover d-none d-lg-block"
+            src="img/2019yakata.jpg"
+            loading="lazy"
+          />
+          <img
+            class="fylogo d-block d-lg-none"
+            src="./img/logo.png"
+            alt="seepロゴ"
+          />
+        </div>
+      </div>
+
+      <!-- FY2018内容 -->
+      <div
+        class="fywraps w-75 mx-auto my-2 rounded position-relative overflow-x-hidden"
+      >
+        <div class="fywrapin1 p-3">
+          <h2 class="FY20xx">FY2018</h2>
+          <ul class="FYlist">
+            <li>2018年04月　キックオフパーティ</li>
+            <li>2018年04月　セキュリティ研修</li>
+            <li>2018年06月　フットサル大会</li>
+            <li>2018年06月　社長会</li>
+            <li>2018年07月　地引網BBQ</li>
+            <li>2018年09月　社長会</li>
+            <li>2018年10月　セキュリティ研修</li>
+            <li>2019年02月　ダーツ大会</li>
+            <li>2019年02月　社長会</li>
+            <li>2019年03月　ソレイユの丘BBQ</li>
+          </ul>
+        </div>
+        <div class="fywrapin2 position-absolute">
+          <img
+            class="fyimg object-fit-cover d-none d-lg-block"
+            src="img/201802darts01.png"
+            loading="lazy"
+          />
+          <img
+            class="fylogo d-block d-lg-none"
+            src="./img/logo.png"
+            alt="seepロゴ"
+          />
+        </div>
+      </div>
+
+      <!-- FY2017内容 -->
+      <div
+        class="fywraps w-75 mx-auto my-2 rounded position-relative overflow-x-hidden"
+      >
+        <div class="fywrapin1 p-3">
+          <h2 class="FY20xx">FY2017</h2>
+          <ul class="FYlist">
+            <li>2017年04月　キックオフパーティ</li>
+            <li>2017年04月　セキュリティ研修</li>
+            <li>2017年06月　フットサル大会</li>
+            <li>2017年06月　社長会</li>
+            <li>2017年07月　地引網BBQ</li>
+            <li>2017年09月　社長会</li>
+            <li>2017年10月　営業会</li>
+            <li>2017年11月　セキュリティ研修</li>
+            <li>2018年02月　ダーツ大会</li>
+            <li>2018年02月　社長会</li>
+          </ul>
+        </div>
+        <div class="fywrapin2 position-absolute">
+          <img
+            class="fyimg object-fit-cover d-none d-lg-block"
+            src="img/201707sea02.png"
+            loading="lazy"
+          />
+          <img
+            class="fylogo d-block d-lg-none"
+            src="./img/logo.png"
+            alt="seepロゴ"
+          />
+        </div>
+      </div>
+
+      <!-- FY2016内容 -->
+      <div
+        class="fywraps w-75 mx-auto my-2 rounded position-relative overflow-x-hidden"
+      >
+        <div class="fywrapin1 p-3">
+          <h2 class="FY20xx">FY2016</h2>
+          <ul class="FYlist">
+            <li>2016年04月　キックオフパーティ</li>
+            <li>2016年04月　セキュリティ研修</li>
+            <li>2016年06月　ママチャリレース</li>
+            <li>2016年06月　社長会</li>
+            <li>2016年08月　地引網BBQ</li>
+            <li>2016年10月　セキュリティ研修</li>
+            <li>2016年10月　社長会</li>
+            <li>2017年01月　研修旅行</li>
+            <li>2017年02月　ダーツ大会</li>
+            <li>2017年02月　社長会</li>
+            <li>2017年03月　経営者向け研修</li>
+          </ul>
+        </div>
+        <div class="fywrapin2 position-absolute">
+          <img
+            class="fyimg object-fit-cover d-none d-lg-block"
+            src="img/201606mamachari02.jpg"
+            loading="lazy"
+          />
+          <img
+            class="fylogo d-block d-lg-none"
+            src="./img/logo.png"
+            alt="seepロゴ"
+          />
+        </div>
+      </div>
+
+      <!-- FY2015内容 -->
+      <div
+        class="fywraps w-75 mx-auto my-2 rounded position-relative overflow-x-hidden"
+      >
+        <div class="fywrapin1 p-3">
+          <h2 class="FY20xx">FY2015</h2>
+          <ul class="FYlist">
+            <li>2015年04月　キックオフパーティ</li>
+            <li>2015年07月　ダーツ大会</li>
+            <li>2015年08月　地引網BBQ</li>
+            <li>2015年10月　ダーツ大会</li>
+            <li>2015年09月　社長会</li>
+            <li>2015年10月　セキュリティ研修</li>
+            <li>2016年02月　ダーツ大会</li>
+          </ul>
+        </div>
+        <div class="fywrapin2 position-absolute">
+          <img
+            class="fyimg object-fit-cover d-none d-lg-block"
+            src="img/201510sec.jpg"
+            loading="lazy"
+          />
+          <img
+            class="fylogo d-block d-lg-none"
+            src="./img/logo.png"
+            alt="seepロゴ"
+          />
+        </div>
+      </div>
+
+      <!-- FY2014内容 -->
+      <div
+        class="fywraps w-75 mx-auto my-2 rounded position-relative overflow-x-hidden"
+      >
+        <div class="fywrapin1 p-3">
+          <h2 class="FY20xx">FY2014</h2>
+          <ul class="FYlist">
+            <li>2014年08月　地引網BBQ</li>
+            <li>2015年02月　ダーツ大会</li>
+          </ul>
+        </div>
+        <div class="fywrapin2 position-absolute">
+          <img
+            class="fyimg object-fit-cover d-none d-lg-block"
+            src="img/201408bbq04.jpg"
+            loading="lazy"
+          />
+          <img
+            class="fylogo d-block d-lg-none"
+            src="./img/logo.png"
+            alt="seepロゴ"
+          />
+        </div>
+      </div>
+    </div>
+
+    <!-- フッター（コピーライト）-->
+    <footer>
+      <p class="text-center mb-0 py-3">Copyright(c) 2024 SEEP</p>
+    </footer>
+
+    <!-- bootstrapJS -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

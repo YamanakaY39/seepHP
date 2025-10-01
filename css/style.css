@@ -1,0 +1,234 @@
+/* @font-face {
+  font-family: "Noto Sans JP";
+  font-display: swap;
+  src: url("../fonts/NotoSansJP-VariableFont_wght.ttf") format("TrueType");
+} */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Noto Sans JP", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+h1,
+h2,
+h3 {
+  font-family: "Noto Sans JP", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}
+h4,
+h5 {
+  font-family: "Noto Sans JP", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+/* ナビゲーション */
+.para-opacity {
+  opacity: 0.4;
+}
+
+/* TOPコンテンツ */
+.container1 {
+  min-height: 90vh;
+  background-color: #f4f4f4;
+}
+.wrap_right {
+  /* /* background-repeat: no-repeat;
+  background-size: cover; */
+  overflow: hidden;
+  width: 50vw;
+}
+
+/* コンセプトコンテンツ */
+/* 共通 */
+.hscrl_item {
+  background-color: #eee;
+}
+.index1 {
+  color: #999;
+  border-bottom: solid;
+  border-color: #ca0a0a;
+  border-width: 5px;
+  top: 10%;
+  left: 20%;
+}
+.index1::first-letter {
+  color: #3bb;
+}
+.conceptpara1 {
+  font-size: 1.5em;
+  color: #222;
+  width: 50%;
+  top: 65%;
+  right: 10%;
+  text-shadow: 1px 1px 0 #fff, -1px -1px 0 #fff, -1px 1px 0 #fff,
+    1px -1px 0 #fff, 0px 1px 0 #fff, 0-1px 0 #fff, -1px 0 0 #fff, 1px 0 0 #fff;
+}
+@media screen and (max-width: 767px) {
+  /*　画面サイズが756pxまではここを読み込む　*/
+  .index1 {
+    top: 14%;
+    left: 40%;
+  }
+  .conceptpara1 {
+    font-size: 1em;
+    color: #222;
+    width: 80%;
+    top: 70%;
+    left: 10%;
+    text-shadow: 1px 1px 0 #fff, -1px -1px 0 #fff, -1px 1px 0 #fff,
+      1px -1px 0 #fff, 0px 1px 0 #fff, 0-1px 0 #fff, -1px 0 0 #fff, 1px 0 0 #fff;
+  }
+}
+/* スライド1 */
+.conceptimg1 {
+  height: 60vh;
+  width: 40vw;
+  /* object-fit: cover; */
+  overflow: hidden;
+  opacity: 0.6;
+  border-radius: 3%;
+  bottom: 10%;
+  left: 10%;
+}
+.conceptimg2 {
+  height: 60vh;
+  width: 40vw;
+  /* object-fit: cover; */
+  overflow: hidden;
+  opacity: 0.6;
+  border-radius: 3%;
+  top: 10%;
+  right: 10%;
+}
+@media screen and (max-width: 767px) {
+  /*　画面サイズが756pxからはここを読み込む　*/
+  .conceptimg1 {
+    height: 60vh;
+    width: 80vw;
+    /* object-fit: cover; */
+    overflow: hidden;
+    opacity: 0.6;
+    border-radius: 3%;
+    bottom: 20%;
+    left: 10%;
+  }
+}
+/* スライド2 */
+.conceptimg3 {
+  height: 50vh;
+  width: 70vw;
+  /* object-fit: cover; */
+  overflow: hidden;
+  opacity: 0.6;
+  border-radius: 3%;
+  top: 20%;
+  left: 25%;
+}
+@media screen and (max-width: 767px) {
+  /*　画面サイズが756pxからはここを読み込む　*/
+  .conceptimg3 {
+    height: 60vh;
+    width: 80vw;
+    /* object-fit: cover; */
+    overflow: hidden;
+    opacity: 0.6;
+    border-radius: 3%;
+    bottom: 20%;
+    left: 10%;
+  }
+}
+/* スライド3 */
+.conceptimg4 {
+  bottom: 0%;
+  left: 10%;
+  height: 80vh;
+  width: 30vw;
+  /* object-fit: cover; */
+  overflow: hidden;
+  opacity: 0.6;
+  border-radius: 3%;
+}
+.conceptimg5 {
+  top: 10%;
+  right: 10%;
+  height: 80vh;
+  width: 30vw;
+  /* object-fit: cover; */
+  overflow: hidden;
+  opacity: 0.6;
+  border-radius: 3%;
+}
+@media screen and (max-width: 767px) {
+  /*　画面サイズが756pxからはここを読み込む　*/
+  .conceptimg4 {
+    height: 60vh;
+    width: 80vw;
+    /* object-fit: cover; */
+    overflow: hidden;
+    opacity: 0.6;
+    border-radius: 3%;
+    bottom: 20%;
+    left: 10%;
+  }
+}
+
+/* 組織概要 */
+.post {
+  width: 95px;
+}
+
+.fullName {
+  width: 120px;
+}
+
+/* 活動内容 */
+.fywraps {
+  min-height: 260px;
+  background: rgb(255, 255, 255);
+  background: linear-gradient(
+    100deg,
+    rgba(255, 255, 255, 1) 0%,
+    rgba(255, 255, 255, 1) 50%,
+    rgba(229, 255, 243, 1) 50%,
+    rgba(229, 255, 243, 1) 100%
+  );
+}
+.FY20xx {
+  color: #8cc3a9;
+  border-bottom: 3px dotted #d1e7dd;
+  padding-bottom: 5px;
+}
+.fywrapin1 {
+  width: 350px;
+}
+.fywrapin2 {
+  top: 15%;
+  right: 5%;
+}
+.FYlist {
+  font-size: 0.875rem;
+  list-style: none;
+}
+.fyimg {
+  width: 300px;
+  height: 200px;
+  box-shadow: 10px 10px 5px -5px #777777;
+}
+.fylogo {
+  opacity: 0.4;
+  transform: translateY(60px);
+  width: 40vw;
+}
+
+/* フッター */
+footer {
+  background-color: rgba(248, 249, 250, 1);
+}
